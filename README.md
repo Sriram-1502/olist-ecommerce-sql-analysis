@@ -78,29 +78,42 @@ The database contains 8 tables:
 ## Project Structure
 
 ```text
-Ecommerce_sql_project/
-│
-├── data/
-│   └── raw/
+olist-ecommerce-sql-analysis/
 │
 ├── sql/
 │   ├── 01_data_exploration.sql
 │   └── 02_business_analysis.sql
 │
 ├── screenshots/
+│   ├── 01_order_status.png
+│   ├── 02_monthly_revenue.png
+│   ├── 03_average_order_value.png
+│   ├── 04_delivery_performance.png
+│   ├── 05_repeat_customers.png
+│   └── 06_revenue_by_state.png
 │
 └── README.md
 ```
+
+## Dataset Source
+
+**Dataset:** Olist Brazilian E-Commerce Public Dataset
+
+**Source:** [Kaggle – Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+The original dataset contains information about customers, orders, products, sellers, payments, and reviews.
 
 ## Learning Outcomes
 
 Through this project, I gained practical experience in:
 
-- Working with multiple relational tables.
+- Exploring and understanding relational datasets.
 - Writing SQL queries for business analysis.
-- Analyzing customer purchasing patterns.
+- Joining multiple tables using primary and foreign keys.
+- Using aggregate functions and subqueries.
+- Analyzing customer purchasing behavior.
 - Identifying revenue and sales trends.
-- Evaluating delivery performance and customer reviews.
+- Evaluating delivery performance.
 - Converting raw data into meaningful business insights.
 
 ## Author
@@ -109,8 +122,9 @@ Through this project, I gained practical experience in:
 
 2nd Year EEE Student | JNTUH
 
-Interested in technology, SQL, and data analytics.
+Interested in SQL, data analytics, and technology.
 
 ---
 
+*This project was completed as part of my practical learning journey in SQL and data analysis.*
 *This project was completed as part of my practical learning journey in SQL and data analysis.*
