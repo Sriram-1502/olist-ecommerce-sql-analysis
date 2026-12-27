@@ -78,19 +78,18 @@ The database contains 8 tables:
 ## Project Structure
 
 ```text
-Ecommerce_sql_project/
-│
-├── data/
-│   └── raw/
-│
+olist-ecommerce-sql-analysis/
 ├── sql/
 │   ├── 01_data_exploration.sql
 │   └── 02_business_analysis.sql
-│
 ├── screenshots/
-│
+│   ├── 01_order_status.png
+│   ├── 02_monthly_revenue.png
+│   ├── 03_average_order_value.png
+│   ├── 04_delivery_performance.png
+│   ├── 05_repeat_customers.png
+│   └── 06_revenue_by_state.png
 └── README.md
-```
 
 ## Learning Outcomes
 
